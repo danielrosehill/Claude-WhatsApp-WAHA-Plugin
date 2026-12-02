@@ -12,6 +12,7 @@ serve several people's accounts, each with their own WAHA container and MCP serv
 | `message-new-number` | First message to a number you've never messaged: normalise local numbers, check it's on WhatsApp, intro line, text + photos, then save the contact (placeholder name if unknown). |
 | `create-group` | New group with contacts and/or new numbers, opening message, invite link for anyone who couldn't be added; add/remove/promote members. |
 | `leave-or-archive` | Archive, unarchive or leave chats and groups; bulk tidy of dead groups with confirmation. |
+| `delete-message` | Delete (revoke) your own sent messages for everyone, on explicit request: confirm, oldest first within the ~60 h window, `@lid` chat-id gotcha, verify by re-reading. Needs `waha_delete`. |
 | `whatsapp-health` | Session state, WhatsApp message capping and reach-out lock, version, container restarts, live reads. |
 
 ## Requirements
